@@ -1,0 +1,10 @@
+GLC repository preparation notes
+
+This folder combines the GLC Metadata Builder export with the six recording files referenced by data/datasets.json for participant P001.
+
+Before pushing to GitHub:
+- Keep the repository PRIVATE while it contains participant-level research data.
+- Confirm that sharing these recordings is permitted by the study consent, ethics approval, and data-management plan.
+- Add the official GLC validation workflow under .github/workflows/ after confirming its current instructions. No workflow has been fabricated or added here.
+
+Recording paths were checked against data/datasets.json.

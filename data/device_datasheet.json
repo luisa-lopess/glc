@@ -1,0 +1,303 @@
+[
+  {
+    "schema_version": "4.0.0",
+    "datasheet_id": "condor-acttrust-1",
+    "datasheet_manufacturer": "Condor Instruments",
+    "datasheet_type": "Wrist-worn actigraph",
+    "datasheet_model": "Acttrust 1",
+    "datasheet_channel": [
+      {
+        "datasheet_channel_nr": 1,
+        "datasheet_channel_name": "Timestamp",
+        "datasheet_channel_unit": "hh:mm"
+      },
+      {
+        "datasheet_channel_nr": 2,
+        "datasheet_channel_name": "Milliseconds component of timestamp"
+      },
+      {
+        "datasheet_channel_nr": 3,
+        "datasheet_channel_name": "Event marker code"
+      },
+      {
+        "datasheet_channel_nr": 4,
+        "datasheet_channel_name": "TEMPERATURE",
+        "datasheet_channel_unit": "Cel",
+        "datasheet_channel_description": "Skin temperature"
+      },
+      {
+        "datasheet_channel_nr": 5,
+        "datasheet_channel_name": "EXT TEMPERATURE",
+        "datasheet_channel_unit": "Cel",
+        "datasheet_channel_description": "External temperature"
+      },
+      {
+        "datasheet_channel_nr": 6,
+        "datasheet_channel_name": "ORIENTATION",
+        "datasheet_channel_unit": "Device orientation"
+      },
+      {
+        "datasheet_channel_nr": 7,
+        "datasheet_channel_name": "PIM",
+        "datasheet_channel_unit": "activity_count",
+        "datasheet_channel_description": "Proportional Integral Mode activity"
+      },
+      {
+        "datasheet_channel_nr": 8,
+        "datasheet_channel_name": "PIMn",
+        "datasheet_channel_unit": "activity_count/s",
+        "datasheet_channel_description": "Proportional Integral Mode activity normalized per second"
+      },
+      {
+        "datasheet_channel_nr": 9,
+        "datasheet_channel_name": "TAT",
+        "datasheet_channel_unit": "threshold_count",
+        "datasheet_channel_description": "Time Above Threshold activity"
+      },
+      {
+        "datasheet_channel_nr": 10,
+        "datasheet_channel_name": "TATn",
+        "datasheet_channel_unit": "threshold_count/s",
+        "datasheet_channel_description": "Time Above Threshold activity normalized per second"
+      },
+      {
+        "datasheet_channel_nr": 11,
+        "datasheet_channel_name": "ZCM",
+        "datasheet_channel_unit": "crossing_count",
+        "datasheet_channel_description": "Zero Crossing Mode activity"
+      },
+      {
+        "datasheet_channel_nr": 12,
+        "datasheet_channel_name": "ZCMn",
+        "datasheet_channel_unit": "crossing_count/s",
+        "datasheet_channel_description": "Zero Crossing Mode activity normalized per second"
+      },
+      {
+        "datasheet_channel_nr": 13,
+        "datasheet_channel_name": "LIGHT",
+        "datasheet_channel_unit": "lx",
+        "datasheet_channel_description": "Photopic illuminance"
+      },
+      {
+        "datasheet_channel_nr": 14,
+        "datasheet_channel_name": "AMB LIGHT",
+        "datasheet_channel_unit": "uW/m2",
+        "datasheet_channel_description": "Ambient  light intensity"
+      },
+      {
+        "datasheet_channel_nr": 15,
+        "datasheet_channel_name": "RED LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "Red light intensity"
+      },
+      {
+        "datasheet_channel_nr": 16,
+        "datasheet_channel_name": "GREEN LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "Green light intensity"
+      },
+      {
+        "datasheet_channel_nr": 17,
+        "datasheet_channel_name": "BLUE LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "Blue light intensity"
+      },
+      {
+        "datasheet_channel_nr": 18,
+        "datasheet_channel_name": "IR LIGHT",
+        "datasheet_channel_unit": "normalized_sensor_count",
+        "datasheet_channel_description": "Infrared spectral sensor channel"
+      },
+      {
+        "datasheet_channel_nr": 19,
+        "datasheet_channel_name": "UVA LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "UVA light intensity"
+      },
+      {
+        "datasheet_channel_nr": 20,
+        "datasheet_channel_name": "UVB LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "UVB light intensity"
+      },
+      {
+        "datasheet_channel_nr": 21,
+        "datasheet_channel_name": "STATE",
+        "datasheet_channel_unit": "Device or derived sleep-state code"
+      }
+    ],
+    "datasheet_sensor_modality": [
+      "other"
+    ],
+    "datasheet_sensor_modality_other": ".",
+    "datasheet_calibration_parameters": [
+      {
+        "parameter_name": "Accelerometer: Axes 3",
+        "parameter_value": "Resolution 12 bits",
+        "parameter_unit": "Sampling Rate 25Hz"
+      },
+      {
+        "parameter_name": "Temperature Sensors: Precision +/-0.5ºC (20°C to 40°C)/ 1°C",
+        "parameter_value": "Operating Range 0°C – 70°C"
+      },
+      {
+        "parameter_name": "Light Sensor: Spectrum Red, Green, Blue and Inferred",
+        "parameter_value": "Observations Measures the intensity of each spectrum individual and the total light intensity",
+        "parameter_unit": "Operation interval 0.01 - 8388.61µW/cm2",
+        "parameter_description": "Precision 10% a 10µW/cm2 (typical)"
+      }
+    ]
+  },
+  {
+    "schema_version": "4.0.0",
+    "datasheet_id": "condor-acttrust-2",
+    "datasheet_manufacturer": "Condor Instruments",
+    "datasheet_type": "Wrist-worn actigraph",
+    "datasheet_model": "Acttrust 2",
+    "datasheet_channel": [
+      {
+        "datasheet_channel_nr": 1,
+        "datasheet_channel_name": "DATE/TIME",
+        "datasheet_channel_unit": "Timestamp"
+      },
+      {
+        "datasheet_channel_nr": 2,
+        "datasheet_channel_name": "MS",
+        "datasheet_channel_unit": "ms",
+        "datasheet_channel_description": "Milliseconds component of timestamp"
+      },
+      {
+        "datasheet_channel_nr": 3,
+        "datasheet_channel_name": "EVENT",
+        "datasheet_channel_unit": "Event marker code"
+      },
+      {
+        "datasheet_channel_nr": 4,
+        "datasheet_channel_name": "TEMPERATURE",
+        "datasheet_channel_unit": "Cel",
+        "datasheet_channel_description": "Skin temperature"
+      },
+      {
+        "datasheet_channel_nr": 5,
+        "datasheet_channel_name": "EXT TEMPERATURE",
+        "datasheet_channel_unit": "Cel",
+        "datasheet_channel_description": "External temperature"
+      },
+      {
+        "datasheet_channel_nr": 6,
+        "datasheet_channel_name": "ORIENTATION",
+        "datasheet_channel_unit": "Device orientation code"
+      },
+      {
+        "datasheet_channel_nr": 7,
+        "datasheet_channel_name": "PIM",
+        "datasheet_channel_unit": "activity_count",
+        "datasheet_channel_description": "Proportional Integral Mode activity"
+      },
+      {
+        "datasheet_channel_nr": 8,
+        "datasheet_channel_name": "PIMn",
+        "datasheet_channel_unit": "activity_count/s",
+        "datasheet_channel_description": "Proportional Integral Mode activity normalized per second"
+      },
+      {
+        "datasheet_channel_nr": 9,
+        "datasheet_channel_name": "TAT",
+        "datasheet_channel_unit": "threshold_count",
+        "datasheet_channel_description": "Time Above Threshold activity"
+      },
+      {
+        "datasheet_channel_nr": 10,
+        "datasheet_channel_name": "TATN",
+        "datasheet_channel_unit": "threshold_count/s",
+        "datasheet_channel_description": "Time Above Threshold activity normalized per second"
+      },
+      {
+        "datasheet_channel_nr": 11,
+        "datasheet_channel_name": "ZCM",
+        "datasheet_channel_unit": "crossing_count",
+        "datasheet_channel_description": "Zero Crossing Mode activity"
+      },
+      {
+        "datasheet_channel_nr": 12,
+        "datasheet_channel_name": "ZCMn",
+        "datasheet_channel_unit": "crossing_count/s",
+        "datasheet_channel_description": "Zero Crossing Mode activity normalized per second"
+      },
+      {
+        "datasheet_channel_nr": 13,
+        "datasheet_channel_name": "LIGHT",
+        "datasheet_channel_unit": "lx",
+        "datasheet_channel_description": "Photopic illuminance"
+      },
+      {
+        "datasheet_channel_nr": 14,
+        "datasheet_channel_name": "AMB LIGHT",
+        "datasheet_channel_unit": "uW/m2",
+        "datasheet_channel_description": "Ambient light intensity"
+      },
+      {
+        "datasheet_channel_nr": 15,
+        "datasheet_channel_name": "RED LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "Red light intensity"
+      },
+      {
+        "datasheet_channel_nr": 16,
+        "datasheet_channel_name": "GREEN LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "Green light intensity"
+      },
+      {
+        "datasheet_channel_nr": 17,
+        "datasheet_channel_name": "BLUE LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "Blue light intensity"
+      },
+      {
+        "datasheet_channel_nr": 18,
+        "datasheet_channel_name": "IR LIGHT",
+        "datasheet_channel_unit": "normalized_sensor_count",
+        "datasheet_channel_description": "Infrared spectral sensor channel"
+      },
+      {
+        "datasheet_channel_nr": 19,
+        "datasheet_channel_name": "UVA LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "UVA light intensity"
+      },
+      {
+        "datasheet_channel_nr": 20,
+        "datasheet_channel_name": "UVB LIGHT",
+        "datasheet_channel_unit": "uW/cm2",
+        "datasheet_channel_description": "UVB light intensity"
+      },
+      {
+        "datasheet_channel_nr": 21,
+        "datasheet_channel_name": "STATE",
+        "datasheet_channel_unit": "Device or derived sleep-state code"
+      }
+    ],
+    "datasheet_sensor_modality": [
+      "other"
+    ],
+    "datasheet_sensor_modality_other": ".",
+    "datasheet_calibration_parameters": [
+      {
+        "parameter_name": "Accelerometer: Axes 3",
+        "parameter_value": "Resolution 12 bits",
+        "parameter_unit": "Sampling Rate 25Hz"
+      },
+      {
+        "parameter_name": "Temperature Sensors: Precision +/-0.5ºC (20°C to 40°C)/ 1°C",
+        "parameter_value": "Operating Range 0°C – 70°C"
+      },
+      {
+        "parameter_name": "Light Sensor: Spectrum Red, Green, Blue and Inferred",
+        "parameter_value": "Observations Measures the intensity of each spectrum individual and the total light intensity",
+        "parameter_unit": "Operation interval 0.01 - 8388.61µW/cm2",
+        "parameter_description": "Precision 10% a 10µW/cm2 (typical)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "schema_version": "4.0.0",
+    "study_internal_id": "ADOLESCENT_SLEEP_LIGHT_BRAZIL",
+    "study_title": "Computational methods for light exposure data: Integration into a longitudinal study of sleep and circadian rhythmicity in adolescents",
+    "study_ethics": "Comitê de Ética em Pesquisa Universidade Federal de São Paulo - UNIFESP (5505)",
+    "study_short_description": "This longitudinal observational study investigates the relationships between sleep, circadian rhythms, and light exposure in adolescents throughout their three years of high school. Students were recruited during their first year of high school, and actigraphy assessments were repeated annually over the three-year follow-up period. Repeated assessments characterize sleep-wake patterns and daily light exposure over time.",
+    "study_sample": "Healthy high school students between 15 and 18 years.",
+    "study_setting": "School-based field study",
+    "study_geographical_location": "São Paulo, Brazil",
+    "study_contributors": [
+      {
+        "contributor_full_name": "Luisa Costa-Lopes",
+        "contributor_roles": [
+          "Author",
+          "data collector"
+        ],
+        "contributor_email": "luisa.lopes@unifesp.br",
+        "contributor_orcid": "0000-0002-7589-9925",
+        "contributor_institution": {
+          "contributor_institution_name": "Universidade Federal de São Paulo",
+          "contributor_institution_country": "Brazil",
+          "contributor_institution_city": "São Paulo"
+        }
+      },
+      {
+        "contributor_full_name": "Vânia D'Almeida",
+        "contributor_roles": [
+          "Author"
+        ],
+        "contributor_orcid": "0000-0003-0947-5312",
+        "contributor_institution": {
+          "contributor_institution_name": "Universidade Federal de São Paulo",
+          "contributor_institution_country": "Brazil",
+          "contributor_institution_city": "São Paulo"
+        }
+      },
+      {
+        "contributor_full_name": "Julia Ribeiro da Silva Vallim",
+        "contributor_roles": [
+          "Author"
+        ],
+        "contributor_orcid": "0000-0001-8708-8479",
+        "contributor_institution": {
+          "contributor_institution_name": "Universidade Federal de São Paulo",
+          "contributor_institution_country": "Brazil",
+          "contributor_institution_city": "São Paulo"
+        }
+      },
+      {
+        "contributor_full_name": "Fernando Mazzilli Louzada",
+        "contributor_roles": [
+          "Author"
+        ],
+        "contributor_orcid": "0000-0002-4982-8082",
+        "contributor_institution": {
+          "contributor_institution_name": "Universidade Federal do Paraná",
+          "contributor_institution_country": "Brazil",
+          "contributor_institution_city": "Paraná"
+        }
+      },
+      {
+        "contributor_full_name": "Manuel Spitschan",
+        "contributor_roles": [
+          "Author"
+        ],
+        "contributor_orcid": "0000-0002-8572-9268",
+        "contributor_institution": {
+          "contributor_institution_name": "Max Planck Institute for Biological Cybernetics",
+          "contributor_institution_country": "Germany",
+          "contributor_institution_city": "Tübingen"
+        }
+      },
+      {
+        "contributor_full_name": "Johannes Zauner",
+        "contributor_roles": [
+          "Author"
+        ],
+        "contributor_orcid": "0000-0003-2171-4566",
+        "contributor_institution": {
+          "contributor_institution_name": "Technical University of Munich",
+          "contributor_institution_country": "Germany",
+          "contributor_institution_city": "Munich"
+        }
+      }
+    ],
+    "study_datasets": [
+      "P001_DC1",
+      "P001_DC2",
+      "P001_DC3"
+    ],
+    "study_type": "\tProspective longitudinal observational study",
+    "study_funding_sources": [
+      "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+      "Brazil. Grants No. 2023/00259-6 and 2025/28589-5."
+    ],
+    "study_keywords": [
+      "Adolescents",
+      "sleep",
+      "circadian rhythms",
+      "light exposure",
+      "actigraphy",
+      "longitudinal study"
+    ]
+  }
+]

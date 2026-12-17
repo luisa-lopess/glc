@@ -1,0 +1,44 @@
+{
+  "profile": "schemas/4.0.0/glc-dp-profile.json",
+  "schema_version": "4.0.0",
+  "name": "",
+  "title": "",
+  "resources": [
+    {
+      "name": "study",
+      "path": "data/study.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/4.0.0/study.schema.json"
+    },
+    {
+      "name": "participants",
+      "path": "data/participants.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": "schemas/4.0.0/participants.schema.json"
+    },
+    {
+      "name": "datasets",
+      "path": "data/datasets.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/4.0.0/dataset.schema.json"
+    },
+    {
+      "name": "devices",
+      "path": "data/devices.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/4.0.0/device.schema.json"
+    },
+    {
+      "name": "device_datasheets",
+      "path": "data/device_datasheet.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/4.0.0/device_datasheet.schema.json"
+    }
+  ]
+}
