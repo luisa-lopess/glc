@@ -2,7 +2,7 @@
   "profile": "schemas/4.0.0/glc-dp-profile.json",
   "schema_version": "4.0.0",
   "name": "",
-  "title": "",
+  "title": "adolescent-sleep-light-brazil",
   "resources": [
     {
       "name": "study",
