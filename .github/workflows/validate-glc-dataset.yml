@@ -14,6 +14,6 @@ permissions:
 
 jobs:
   validate:
-    uses: GlobalLightCommons/glc-framework/.github/workflows/validate.yml@validator-v0.8.0
+    uses: GlobalLightCommons/glc-framework/.github/workflows/validate.yml@validator-v0.8.1
     with:
       datapackage: datapackage.json
