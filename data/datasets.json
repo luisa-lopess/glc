@@ -30177,7 +30177,7 @@
         "dataset_file_device_location_type": "body_worn",
         "dataset_file_temporal_resolution": {
           "resolution_type": "fixed_interval",
-          "value": 0,
+          "value": 60,
           "unit": "second"
         },
         "dataset_file_instructions": "Participants were instructed to wear the ActTrust device on their wrist as much as possible throughout the monitoring period, removing it only during contact or water sports, and showering. They were instructed to press the device's event marker button immediately before and after each removal.",
@@ -30466,7 +30466,7 @@
         "dataset_file_device_location_type": "body_worn",
         "dataset_file_temporal_resolution": {
           "resolution_type": "fixed_interval",
-          "value": 0,
+          "value": 60,
           "unit": "second"
         },
         "dataset_file_instructions": "Participants were instructed to wear the ActTrust device on their wrist as much as possible throughout the monitoring period, removing it only during contact or water sports, and showering. They were instructed to press the device's event marker button immediately before and after each removal.",
@@ -41172,7 +41172,7 @@
         "dataset_file_device_location_type": "body_worn",
         "dataset_file_temporal_resolution": {
           "resolution_type": "fixed_interval",
-          "value": 0,
+          "value": 60,
           "unit": "second"
         },
         "dataset_file_instructions": "Participants were instructed to wear the ActTrust device on their wrist as much as possible throughout the monitoring period, removing it only during contact or water sports, and showering. They were instructed to press the device's event marker button immediately before and after each removal.",
